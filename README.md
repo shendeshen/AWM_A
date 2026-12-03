@@ -1,18 +1,15 @@
-# 项目说明 (Project Overview)
+# **Project Overview**
 
-本项目包含主算法、对比实验、消融实验以及相关数据集。以下是各目录及实验环境的详细说明：
+This repository contains the implementation of the proposed algorithm, comparative experiments, ablation studies, and associated datasets. The directory structure and experimental environment are described below.
 
-## 目录结构说明
+## **Directory Structure**
 
-*   **`data/` (数据文件夹)**
-    包含主算法所需的数据。数据均为**已处理好的特征动态增加数据流**（Processed dynamic feature stream）。
+Contains the datasets required by the proposed algorithm. All datasets have been preprocessed into data streams with dynamically increasing feature spaces.
 
-*   **`comparison/` (对比实验文件夹)**
-    包含所有对比算法的代码，以及主对比实验的运行程序。（注：建议将代码库中的 `comparsion` 文件夹重命名为 `comparison` 以防拼写混淆）
+Contains the implementations of all baseline algorithms and the main script for conducting comparative experiments.
 
-*   **`ice/` (消融实验文件夹)**
-    包含消融实验的相关代码，具体为三个算法变体（Variants）的代码实现。
+Contains the source code for the ablation studies, including the implementations of three variants of the proposed algorithm.
 
-## 实验环境
+## **Experimental Environment**
 
-*   **Python 版本**: Python 3.7
+\- **Python Version:** Python 3.7
